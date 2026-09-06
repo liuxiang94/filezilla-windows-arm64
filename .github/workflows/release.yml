@@ -51,7 +51,6 @@ jobs:
             --clean-after-build \
             --triplet=arm64-mingw-dynamic-release \
             $packages
-          cd ${{ github.workspace }}/vcpkg/installed/arm64-mingw-dynamic-release/lib
 
       - name: Build filezilla
         run: |

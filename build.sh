@@ -178,4 +178,4 @@ cp ${prefix}/bin/wxmsw32u_xrc_gcc_custom.dll .
 $TARGET-strip *.dll
 $TARGET-strip *.exe
 cd ..
-7z a FileZilla-${filezilla_version}.zip FileZilla-${filezilla_version}
+7z a FileZilla-${filezilla_version}-${arch}.zip FileZilla-${filezilla_version}
